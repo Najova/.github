@@ -3,7 +3,7 @@
   <img alt="Najova" src="https://raw.githubusercontent.com/Najova/.github/main/profile/najova-logo-light.png" width="260">
 </picture>
 
-Najova is a programming language for websites, Discord bots, games and tools. You write a page, the server behind it and the data it keeps in the same language, and when something is wrong, the error names the line and says what to change.
+Najova is a programming language for websites, Discord bots, games and tools. You write a page, the server behind it and the data it keeps in the same language, and when something is wrong, the error handler names the line and says what to change.
 
 ```
 $let[basket;$list[0.10;0.20;19.99]]
@@ -26,7 +26,7 @@ Najova 1.0 is still being built and there's nothing to download yet. The [roadma
 
 ## Public repositories
 
-Most of Najova is private for now. These two are open source under Apache-2.0:
+These repositories are open source under Apache-2.0:
 
 - [discord.naja](https://github.com/Najova/discord.naja), the extension for writing Discord bots in Najova
 - [discord.naja-packages](https://github.com/Najova/discord.naja-packages), optional add-ons for it (XP and levels, moderation tools, welcome and rank cards)
